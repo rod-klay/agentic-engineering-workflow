@@ -31,7 +31,21 @@ After install, ask your agent to **"set up the agentic engineering workflow"** i
 
 `/defect` and `/idea` are available globally after install — no project-by-project setup.
 
-## Install — Codex, Cursor, Cline, or other agents (manual)
+## Install — Codex
+
+Codex can install the plugin from this repo's Codex marketplace metadata:
+
+```bash
+codex plugin marketplace add Pixel-Perfect-Apps/agentic-engineering-workflow
+codex plugin add agentic-engineering-workflow@agentic-engineering-workflow
+```
+
+After install, ask Codex to `set up the agentic engineering workflow`. Codex
+loads the workflows as skills; it does not currently register plugin slash
+commands in the TUI, so type `use the defect skill ...` or
+`use the idea skill ...` instead of `/defect` or `/idea`.
+
+## Install — Cursor, Cline, or other agents (manual)
 
 These agents don't share Claude Code's plugin format, but the **skills + spec are portable**. Two options:
 
@@ -142,7 +156,7 @@ Pick one at setup (switchable later):
 | Agent | Plugin install | Manual install | Notes |
 |---|---|---|---|
 | Claude Code | ✅ one command | — | Native marketplace + skill format |
-| Codex (OpenAI CLI) | — | ✅ `.agents/skills/` | SKILL.md format compatible |
+| Codex (OpenAI CLI) | ✅ Codex marketplace | ✅ `.agents/skills/` | Loads plugin skills; plugin slash commands are not registered in the TUI |
 | Cursor | — | ⚠️ spec only | No SKILL.md mechanism; paste prompt manually |
 | Cline (VS Code) | — | ⚠️ spec only | Same as Cursor |
 | Aider | — | ⚠️ spec only | Same as Cursor |

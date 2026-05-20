@@ -1,0 +1,43 @@
+{
+  "name": "agentic-engineering-workflow",
+  "version": "0.3.1",
+  "description": "Scaffold an agent-driven team workflow into any workspace. Installs defect and idea capture skills plus a bootstrap skill for AGENTS.md, ADR structure, tracker destinations, and review triads.",
+  "author": {
+    "name": "Pixel Perfect Apps",
+    "url": "https://github.com/Pixel-Perfect-Apps"
+  },
+  "homepage": "https://github.com/Pixel-Perfect-Apps/agentic-engineering-workflow",
+  "repository": "https://github.com/Pixel-Perfect-Apps/agentic-engineering-workflow",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "sprint",
+    "linear",
+    "team",
+    "agentic",
+    "adr",
+    "triad-review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agentic Engineering Workflow",
+    "shortDescription": "Scaffold sprint, ticket, ADR, and triad-review workflows.",
+    "longDescription": "Turn an AI coding agent into a Director of Engineering style coordinator with workspace setup, bug and idea capture, tracker destinations, ADR discipline, and cross-functional review patterns.",
+    "developerName": "Pixel Perfect Apps",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Pixel-Perfect-Apps/agentic-engineering-workflow",
+    "privacyPolicyURL": "https://github.com/Pixel-Perfect-Apps/agentic-engineering-workflow",
+    "termsOfServiceURL": "https://github.com/Pixel-Perfect-Apps/agentic-engineering-workflow",
+    "brandColor": "#2563EB",
+    "defaultPrompt": [
+      "Set up the agentic engineering workflow",
+      "Capture this bug with the defect skill",
+      "Park this product idea with the idea skill"
+    ],
+    "screenshots": []
+  }
+}
